@@ -1,6 +1,8 @@
 # EventPro
 Event registration and management system in Python: events, registrations, payment status, analytics and reports, stored in CSV and JSON.
 
+**Live demo:** https://eventpro-krrish.streamlit.app/
+
 ## Run the web app
     pip install -r requirements.txt
     streamlit run app.py
